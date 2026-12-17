@@ -1,4 +1,4 @@
-# 333CA Dumitrascu Filip-Teodor
+# Dumitrascu Filip-Teodor
 import sys
 import struct
 import wrapper
